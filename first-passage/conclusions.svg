@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 766" width="1080" height="766" role="img" aria-labelledby="title desc"><title id="title">幸存者偏差如何改变信用风险判断？</title><desc id="desc">CRSP 与 Compustat   ·   13,794 家公司   ·   1,231,167 个公司月   ·   A 股复现的核验值另见 README</desc><g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, WenQuanYi Micro Hei, Arial, sans-serif">
+<rect x="0" y="0" width="1080" height="766" fill="#F5F8F9" rx="0"/>
+<rect x="0" y="0" width="1080" height="143" fill="#112E42" rx="0"/>
+<rect x="38" y="25" width="6" height="18" fill="#6FE1C4" rx="0"/>
+<text x="56" y="41" font-size="19" fill="#9BEBDA" font-weight="600" text-anchor="start">原论文实证  /  首达模型     美国  ·  1979 — 2016</text>
+<text x="38" y="86" font-size="34" fill="#FFFFFF" font-weight="700" text-anchor="start">幸存者偏差如何改变信用风险判断？</text>
+<text x="40" y="121" font-size="19" fill="#D1DFE7" font-weight="400" text-anchor="start">CRSP 与 Compustat   ·   13,794 家公司   ·   1,231,167 个公司月   ·   A 股复现的核验值另见 README</text>
+<rect x="25" y="163" width="1030" height="277" fill="#FFFFFF" rx="12"/>
+<text x="48" y="203" font-size="24" fill="#112E42" font-weight="650" text-anchor="start">资产漂移率的公司间分布</text>
+<text x="1030" y="202" font-size="17" fill="#50687C" font-weight="400" text-anchor="end">表 9   /   先对每家公司跨月取中位数，再计算分位数</text>
+<rect x="50" y="224" width="14" height="14" fill="#4564A1" rx="3"/>
+<text x="71" y="238" font-size="17" fill="#4564A1" font-weight="650" text-anchor="start">NMLE</text>
+<rect x="215" y="224" width="14" height="14" fill="#B25C20" rx="3"/>
+<text x="236" y="238" font-size="17" fill="#B25C20" font-weight="650" text-anchor="start">CMLE</text>
+<rect x="380" y="224" width="14" height="14" fill="#007D71" rx="3"/>
+<text x="401" y="238" font-size="17" fill="#007D71" font-weight="650" text-anchor="start">DebCMLE</text>
+<text x="1030" y="238" font-size="16" fill="#50687C" font-weight="400" text-anchor="end">横轴为年化漂移率（%）</text>
+<path d="M151.0 257 L151.0 391" stroke="#E3EAF0" stroke-width="1" fill="none"/>
+<text x="151.0" y="421" font-size="16" fill="#50687C" font-weight="400" text-anchor="middle">-20</text>
+<path d="M243.0 257 L243.0 391" stroke="#E3EAF0" stroke-width="1" fill="none"/>
+<text x="243.0" y="421" font-size="16" fill="#50687C" font-weight="400" text-anchor="middle">-10</text>
+<path d="M335.0 257 L335.0 391" stroke="#91A5AF" stroke-width="1.5" fill="none"/>
+<text x="335.0" y="421" font-size="16" fill="#50687C" font-weight="400" text-anchor="middle">0</text>
+<path d="M427.0 257 L427.0 391" stroke="#E3EAF0" stroke-width="1" fill="none"/>
+<text x="427.0" y="421" font-size="16" fill="#50687C" font-weight="400" text-anchor="middle">10</text>
+<path d="M519.0 257 L519.0 391" stroke="#E3EAF0" stroke-width="1" fill="none"/>
+<text x="519.0" y="421" font-size="16" fill="#50687C" font-weight="400" text-anchor="middle">20</text>
+<path d="M611.0 257 L611.0 391" stroke="#E3EAF0" stroke-width="1" fill="none"/>
+<text x="611.0" y="421" font-size="16" fill="#50687C" font-weight="400" text-anchor="middle">30</text>
+<path d="M703.0 257 L703.0 391" stroke="#E3EAF0" stroke-width="1" fill="none"/>
+<text x="703.0" y="421" font-size="16" fill="#50687C" font-weight="400" text-anchor="middle">40</text>
+<path d="M795.0 257 L795.0 391" stroke="#E3EAF0" stroke-width="1" fill="none"/>
+<text x="795.0" y="421" font-size="16" fill="#50687C" font-weight="400" text-anchor="middle">50</text>
+<path d="M887.0 257 L887.0 391" stroke="#E3EAF0" stroke-width="1" fill="none"/>
+<text x="887.0" y="421" font-size="16" fill="#50687C" font-weight="400" text-anchor="middle">60</text>
+<path d="M978.9999999999999 257 L978.9999999999999 391" stroke="#E3EAF0" stroke-width="1" fill="none"/>
+<text x="978.9999999999999" y="421" font-size="16" fill="#50687C" font-weight="400" text-anchor="middle">70</text>
+<text x="48" y="282" font-size="19" fill="#112E42" font-weight="600" text-anchor="start">P10</text>
+<circle cx="343.096" cy="273" r="6.5" fill="#4564A1"/>
+<text x="354.096" y="278" font-size="16" fill="#4564A1" font-weight="650" text-anchor="start">0.88</text>
+<circle cx="165.904" cy="267" r="6.5" fill="#B25C20"/>
+<text x="153.904" y="272" font-size="16" fill="#B25C20" font-weight="650" text-anchor="end">-18.38</text>
+<circle cx="278.05199999999996" cy="289" r="6.5" fill="#007D71"/>
+<text x="289.05199999999996" y="294" font-size="16" fill="#007D71" font-weight="650" text-anchor="start">-6.19</text>
+<text x="48" y="331" font-size="19" fill="#112E42" font-weight="600" text-anchor="start">P50</text>
+<circle cx="518.9079999999999" cy="322" r="6.5" fill="#4564A1"/>
+<text x="529.9079999999999" y="327" font-size="16" fill="#4564A1" font-weight="650" text-anchor="start">19.99</text>
+<circle cx="458.00399999999996" cy="316" r="6.5" fill="#B25C20"/>
+<text x="446.00399999999996" y="321" font-size="16" fill="#B25C20" font-weight="650" text-anchor="end">13.37</text>
+<circle cx="489.74399999999997" cy="338" r="6.5" fill="#007D71"/>
+<text x="500.74399999999997" y="343" font-size="16" fill="#007D71" font-weight="650" text-anchor="start">16.82</text>
+<text x="48" y="380" font-size="19" fill="#112E42" font-weight="600" text-anchor="start">P90</text>
+<circle cx="948.9159999999999" cy="371" r="6.5" fill="#4564A1"/>
+<text x="936.9159999999999" y="376" font-size="16" fill="#4564A1" font-weight="650" text-anchor="end">66.73</text>
+<circle cx="866.1159999999999" cy="365" r="6.5" fill="#B25C20"/>
+<text x="854.1159999999999" y="370" font-size="16" fill="#B25C20" font-weight="650" text-anchor="end">57.73</text>
+<circle cx="972.0079999999999" cy="387" r="6.5" fill="#007D71"/>
+<text x="983.0079999999999" y="392" font-size="16" fill="#007D71" font-weight="650" text-anchor="start">69.24</text>
+<rect x="25" y="456" width="507" height="252" fill="#FFFFFF" rx="12"/>
+<text x="47" y="496" font-size="23" fill="#112E42" font-weight="650" text-anchor="start">衰退期的高风险尾部</text>
+<text x="47" y="527" font-size="16" fill="#50687C" font-weight="400" text-anchor="start">1990—1991 年衰退最严重时，一年期 PD 的第 90 百分位</text>
+<text x="47" y="567" font-size="18" fill="#4564A1" font-weight="650" text-anchor="start">NMLE</text>
+<rect x="165" y="551" width="249" height="16" fill="#E3EAF0" rx="2"/>
+<rect x="165" y="551" width="112.05" height="16" fill="#4564A1" rx="2"/>
+<text x="509" y="567" font-size="19" fill="#4564A1" font-weight="650" text-anchor="end">约 45%</text>
+<text x="47" y="604" font-size="18" fill="#B25C20" font-weight="650" text-anchor="start">CMLE</text>
+<rect x="165" y="588" width="249" height="16" fill="#E3EAF0" rx="2"/>
+<rect x="165" y="588" width="211.65" height="16" fill="#B25C20" rx="2"/>
+<text x="509" y="604" font-size="19" fill="#B25C20" font-weight="650" text-anchor="end">约 85%</text>
+<text x="47" y="641" font-size="18" fill="#007D71" font-weight="650" text-anchor="start">DebCMLE</text>
+<rect x="165" y="625" width="249" height="16" fill="#E3EAF0" rx="2"/>
+<rect x="165" y="625" width="149.4" height="16" fill="#007D71" rx="2"/>
+<text x="509" y="641" font-size="19" fill="#007D71" font-weight="650" text-anchor="end">约 60%</text>
+<text x="47" y="684" font-size="16" fill="#112E42" font-weight="400" text-anchor="start">相对去偏估计，前两种方法分别低 15、高 25 个百分点。</text>
+<rect x="548" y="456" width="507" height="252" fill="#FFFFFF" rx="12"/>
+<text x="570" y="496" font-size="23" fill="#112E42" font-weight="650" text-anchor="start">被划入高风险组的公司占比</text>
+<text x="570" y="527" font-size="16" fill="#50687C" font-weight="400" text-anchor="start">2000 年，年均 PD 超过统一阈值的公司占比</text>
+<text x="570" y="567" font-size="18" fill="#4564A1" font-weight="650" text-anchor="start">NMLE</text>
+<rect x="688" y="551" width="249" height="16" fill="#E3EAF0" rx="2"/>
+<rect x="688" y="551" width="117.85999999999999" height="16" fill="#4564A1" rx="2"/>
+<text x="1032" y="567" font-size="19" fill="#4564A1" font-weight="650" text-anchor="end">7.1%</text>
+<text x="570" y="604" font-size="18" fill="#B25C20" font-weight="650" text-anchor="start">CMLE</text>
+<rect x="688" y="588" width="249" height="16" fill="#E3EAF0" rx="2"/>
+<rect x="688" y="588" width="210.82" height="16" fill="#B25C20" rx="2"/>
+<text x="1032" y="604" font-size="19" fill="#B25C20" font-weight="650" text-anchor="end">12.7%</text>
+<text x="570" y="641" font-size="18" fill="#007D71" font-weight="650" text-anchor="start">DebCMLE</text>
+<rect x="688" y="625" width="249" height="16" fill="#E3EAF0" rx="2"/>
+<rect x="688" y="625" width="152.71999999999997" height="16" fill="#007D71" rx="2"/>
+<text x="1032" y="641" font-size="19" fill="#007D71" font-weight="650" text-anchor="end">9.2%</text>
+<text x="570" y="684" font-size="16" fill="#112E42" font-weight="400" text-anchor="start">阈值取去偏 PD 在全样本公司月的第 95 百分位。</text>
+<text x="38" y="744" font-size="16" fill="#50687C" font-weight="400" text-anchor="start">来源   /   Amaya, Boudreault &amp; McLeish (2019)，表 9、图 2、图 3 和第 5 节。PD 为模型估计的触线概率。</text>
+</g></svg>

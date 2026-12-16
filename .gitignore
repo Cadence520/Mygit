@@ -1,0 +1,11 @@
+# Keep local research inputs and company-level results out of Git.
+data/
+results/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.joblib
+.venv/
+__pycache__/
+.DS_Store
